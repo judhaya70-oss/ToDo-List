@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySprint - Student Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="cap">🎓</div>
+            <h2>Study<span>Sprint</span></h2>
+            <p>Plan • Study • Achieve ✨</p>
+        </div>
+
+        <nav>
+            <a class="nav-link active" href="#home">⌂ &nbsp; Dashboard</a>
+            <a class="nav-link" href="#tasks">☑ &nbsp; My Tasks</a>
+            <a class="nav-link" href="#analytics">▥ &nbsp; Analytics</a>
+            <a class="nav-link" href="#home">⚙ &nbsp; Settings</a>
+        </nav>
+
+        <div class="sidebar-quote">
+            <p>You've got<br>this! 💜</p>
+        </div>
+
+        <div class="sidebar-decoration">🌿</div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="home">
+
+        <header class="welcome">
+            <div class="avatar">👩🏻‍🎓</div>
+
+            <div class="welcome-text">
+                <p>Good Morning,</p>
+                <h1>Welcome Back! 💜</h1>
+                <span>Keep going, great things await!</span>
+            </div>
+
+            <div class="date-box">
+                📅 <span id="currentDate"></span>
+            </div>
+
+            <div class="dream-text">
+                Dream Big,<br>Study Hard ♡
+            </div>
+        </header>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon purple-icon">✓</div>
+                <div>
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green-icon">✓</div>
+                <div>
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange-icon">⌛</div>
+                <div>
+                    <p>Pending</p>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRESS -->
+        <section class="overview" id="analytics">
+
+            <div class="progress-card">
+                <h3>🏆 Today's Progress</h3>
+
+                <div class="progress-line">
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <p id="progressMessage">
+                    Every small step counts! ✨
+                </p>
+            </div>
+
+            <div class="weekly-card">
+                <h3>📈 Weekly Overview</h3>
+
+                <div class="weekly-bars">
+                    <div><span style="height:35%"></span><small>Mon</small></div>
+                    <div><span style="height:65%"></span><small>Tue</small></div>
+                    <div><span style="height:40%"></span><small>Wed</small></div>
+                    <div><span style="height:85%"></span><small>Thu</small></div>
+                    <div><span style="height:60%"></span><small>Fri</small></div>
+                    <div><span style="height:90%"></span><small>Sat</small></div>
+                    <div><span style="height:45%"></span><small>Sun</small></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- TASK MANAGEMENT -->
+        <section class="tasks-panel" id="tasks">
+
+            <div class="task-header">
+                <h2>☑ My Tasks</h2>
+
+                <div class="task-tools">
+                    <input type="text" id="searchInput"
+                        placeholder="⌕ Search tasks...">
+
+                    <select id="filterInput">
+                        <option value="All">All</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="task-workspace">
+
+                <!-- ADD TASK FORM -->
+                <div class="add-panel">
+
+                    <input type="text" id="taskInput"
+                        placeholder="✨ Enter task title...">
+
+                    <textarea id="descriptionInput"
+                        placeholder="▤ Add description (optional)..."></textarea>
+
+                    <div class="form-options">
+                        <select id="categoryInput">
+                            <option value="College">📁 College</option>
+                            <option value="Personal">💜 Personal</option>
+                            <option value="Project">🚀 Project</option>
+                        </select>
+
+                        <select id="priorityInput">
+                            <option value="High">🚩 High</option>
+                            <option value="Medium" selected>⚑ Medium</option>
+                            <option value="Low">✓ Low</option>
+                        </select>
+                    </div>
+
+                    <input type="date" id="dateInput">
+
+                    <button id="addTaskBtn">＋ Add New Task ↗</button>
+
+                </div>
+
+                <!-- TASK LIST -->
+                <div id="taskList" class="task-list">
+                    <p class="empty-message">
+                        No tasks yet. Add your first task! ✨
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            💗 StudySprint &nbsp; • &nbsp; Be Productive. Be Successful.
+            <span>Your Goals... Our Priority ♡</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
